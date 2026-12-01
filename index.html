@@ -151,6 +151,13 @@
       font-size: 0.95rem;
       margin-bottom: 1.2rem;
     }
+    .card-preview {
+      display: block;
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid var(--card-border);
+      margin-bottom: 1.1rem;
+    }
     .tags {
       display: flex;
       gap: 0.4rem;
@@ -214,21 +221,28 @@
         <div class="card">
           <div class="card-header">
             <h3 class="card-title">
-              <a href="https://github.com/cantauwmar/job-tracker" target="_blank" style="color: var(--primary); text-decoration: none;">Werkstudent Job & Pipeline Tracker ↗</a>
+              <a href="https://github.com/cantauwmar/job-tracker" target="_blank" rel="noopener noreferrer" style="color: var(--primary); text-decoration: none;">Job-Tracker — Privacy-First Bewerbungs- &amp; KI-Pipeline ↗</a>
             </h3>
-            <span class="card-subtitle">Fullstack (2026)</span>
+            <span class="card-subtitle">Open Beta v1 · Fullstack &amp; Extension (2026)</span>
           </div>
+          <a href="https://github.com/cantauwmar/job-tracker" target="_blank" rel="noopener noreferrer">
+            <img src="assets/job-tracker-preview.png" alt="Job-Tracker Dashboard Vorschau mit Eignungs-Scores und Skill-Badges" class="card-preview" loading="lazy">
+          </a>
           <p class="card-body">
-            Fullstack-Webanwendung zur Verwaltung und statistischen Auswertung von Bewerbungsprozessen für Werkstudentenstellen in Berlin. 
-            Modulare Backend-Architektur mit FastAPI, SQLite-Persistenz via SQLAlchemy ORM, Pydantic-Validierung und interaktivem Dark-Mode-Dashboard mit Inline-Editing und automatischen Gehalts-/Conversion-KPIs. Vollständige REST-API mit Swagger/ReDoc Dokumentation.
+            Lokale Fullstack-Plattform zur automatisierten Stellensuche, Bewerbungs-Aufbereitung und Pipeline-Verwaltung (Windows, macOS, Linux &amp; Docker).
+            Umfasst einen Multi-Portal-Job-Scout mit branchenübergreifender LLM-Skill-Erkennung, Eignungs-Scoring, maßgeschneiderten LaTeX-/Hybrid-Unterlagen, Privacy-First IMAP Mail-Sync sowie eine eigene Chrome-Extension für 1-Klick-Formular-Autofill.
+            <strong>Privacy by Design:</strong> Alle sensiblen Personendaten werden vor externen KI-Aufrufen lokal pseudonymisiert, Original-PDFs verlassen niemals den Rechner. Abgesichert durch über 180 automatisierte Unit-, DOM- und E2E-Tests.
           </p>
           <div class="tags">
             <span class="tag">Python 3</span>
             <span class="tag">FastAPI</span>
             <span class="tag">SQLAlchemy</span>
             <span class="tag">SQLite</span>
-            <span class="tag">REST API</span>
-            <span class="tag">Jinja2</span>
+            <span class="tag">Chrome Extension</span>
+            <span class="tag">Gemini API</span>
+            <span class="tag">Privacy by Design</span>
+            <span class="tag">Docker</span>
+            <span class="tag">LaTeX</span>
           </div>
         </div>
 
